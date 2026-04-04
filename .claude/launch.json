@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Next.js Dev (webpack)",
+      "runtimeExecutable": "/usr/local/bin/node",
+      "runtimeArgs": ["node_modules/.bin/next", "dev", "--webpack"],
+      "port": 3001,
+      "autoPort": false
+    },
+    {
+      "name": "Next.js Dev (turbopack)",
+      "runtimeExecutable": "/usr/local/bin/node",
+      "runtimeArgs": ["node_modules/.bin/next", "dev", "--turbopack"],
+      "port": 3002,
+      "autoPort": false
+    }
+  ]
+}
