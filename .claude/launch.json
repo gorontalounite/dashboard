@@ -2,6 +2,13 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "mediahub-dev",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": ["-c", "cd /Users/stevenpolapa/Desktop/gorontalo-mediahub && /usr/local/bin/node node_modules/.bin/next dev -p 3003"],
+      "port": 3003,
+      "autoPort": false
+    },
+    {
       "name": "Next.js Dev (webpack)",
       "runtimeExecutable": "/usr/local/bin/node",
       "runtimeArgs": ["node_modules/.bin/next", "dev", "--webpack"],
